@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amma's Savage Cleaning Taunts — Gala Home Cleaning Contest 🧹🔥</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --yellow: #E8C820;
+  --yellow-light: #F5E060;
+  --yellow-dark: #B89E10;
+  --red: #D42A2A;
+  --red-soft: #E85050;
+  --deep: #1A1210;
+  --deep-mid: #2E2218;
+  --warm-brown: #3E3020;
+  --cream: #FDF8F0;
+  --linen: #F5EDE0;
+  --ink: #1E1810;
+  --muted: #6A5E50;
+  --white: #FFFFFF;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  overflow-x: hidden;
+  font-size: 16px;
+}
+
+.ig-bar {
+  background: var(--deep);
+  text-align: center;
+  padding: .55rem 1rem;
+  font-size: .7rem;
+  font-weight: 700;
+  color: var(--yellow);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.ig-bar a { color: var(--yellow); text-decoration: none; }
+.ig-bar a:hover { color: #fff; }
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3.5rem 1.5rem;
+  background:
+    radial-gradient(ellipse at 50% 80%, rgba(232,200,32,0.06) 0%, transparent 50%),
+    linear-gradient(180deg, var(--warm-brown) 0%, var(--deep-mid) 40%, var(--deep) 100%);
+  color: #fff;
+  z-index: 1;
+}
+
+.hero-brand {
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--yellow);
+  margin-bottom: 1rem;
+  animation: fadeIn .6s ease .2s both;
+}
+.hero-badge {
+  display: inline-block;
+  background: var(--red);
+  color: #fff;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: .35rem 1.3rem;
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+  animation: fadeIn .6s ease .3s both;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: .4rem;
+  animation: fadeUp .7s ease .4s both;
+}
+.hero h1 .warm { color: var(--yellow); }
+.hero h1 .italic { font-style: italic; font-weight: 400; }
+
+.hero-prize {
+  font-size: .9rem;
+  color: var(--yellow);
+  font-weight: 600;
+  margin-bottom: .5rem;
+  animation: fadeUp .7s ease .5s both;
+}
+.hero-sub {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.5);
+  max-width: 440px;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+  animation: fadeUp .7s ease .6s both;
+}
+
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+
+.answer-card {
+  position: relative;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(232,200,32,0.15);
+  border-radius: 8px;
+  padding: 2.5rem 2rem 2rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: left;
+  animation: cardPop .7s ease .75s both;
+}
+@keyframes cardPop {
+  from { opacity:0; transform:scale(.95) translateY(16px); }
+  to { opacity:1; transform:scale(1) translateY(0); }
+}
+
+.answer-ribbon {
+  position: absolute;
+  top: -11px;
+  left: 24px;
+  background: var(--red);
+  color: #fff;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: .25rem 1rem;
+  border-radius: 2px;
+}
+
+.answer-q {
+  font-family: 'Playfair Display', serif;
+  font-size: .95rem;
+  font-style: italic;
+  color: var(--yellow);
+  margin-bottom: .8rem;
+}
+.answer-body {
+  font-family: 'Caveat', cursive;
+  font-size: 1.3rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 1rem;
+}
+.answer-body .hl { color: var(--yellow); font-weight: 600; }
+.answer-body .fire { color: var(--red-soft); font-weight: 600; }
+
+.answer-sign {
+  text-align: right;
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: var(--yellow);
+}
+.answer-footer {
+  margin-top: 1rem;
+  padding-top: .8rem;
+  border-top: 1px solid rgba(232,200,32,0.1);
+  font-size: .75rem;
+  color: rgba(255,255,255,0.25);
+  text-align: center;
+  font-style: italic;
+}
+
+.section {
+  position: relative;
+  padding: 5rem 1.5rem;
+  z-index: 1;
+}
+.section-tag {
+  display: inline-block;
+  font-size: .6rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: .5rem;
+}
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 5.5vw, 2.6rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: .5rem;
+}
+.section-desc {
+  font-size: .95rem;
+  color: var(--muted);
+  max-width: 450px;
+  line-height: 1.7;
+  margin-bottom: 2.2rem;
+}
+
+.taunt-section {
+  background: var(--linen);
+  text-align: center;
+}
+.taunt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+  max-width: 780px;
+  margin: 0 auto;
+}
+.t-card {
+  background: #fff;
+  border: 1px solid rgba(212,42,42,0.06);
+  border-radius: 8px;
+  padding: 1.8rem 1.5rem;
+  text-align: left;
+  transition: all .35s ease;
+}
+.t-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(212,42,42,0.06); }
+.t-emoji { font-size: 1.8rem; margin-bottom: .5rem; display: block; }
+.t-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--deep-mid);
+  margin-bottom: .3rem;
+}
+.t-quote {
+  font-family: 'Caveat', cursive;
+  font-size: 1.05rem;
+  color: var(--red);
+  font-weight: 600;
+  margin-bottom: .4rem;
+  line-height: 1.5;
+}
+.t-text {
+  font-size: .85rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.t-tag {
+  display: inline-block;
+  margin-top: .6rem;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--yellow-dark);
+}
+
+.goat-section { text-align: center; }
+.goat-card {
+  background: var(--deep-mid);
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.goat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 2px;
+  background: linear-gradient(90deg, var(--yellow), var(--red), var(--yellow));
+}
+.goat-emoji { font-size: 2.5rem; margin-bottom: .8rem; display: block; }
+.goat-text {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.85;
+  margin-bottom: .8rem;
+}
+.goat-text .warm { color: var(--yellow); font-weight: 700; }
+.goat-small {
+  font-size: .78rem;
+  color: rgba(255,255,255,0.3);
+  font-style: italic;
+}
+
+.comment-section {
+  background: var(--linen);
+  text-align: center;
+}
+.comment-box {
+  background: #fff;
+  border: 1px solid rgba(212,42,42,0.08);
+  border-radius: 8px;
+  padding: 2rem 1.8rem;
+  max-width: 540px;
+  margin: 0 auto;
+  text-align: left;
+  box-shadow: 0 8px 28px rgba(212,42,42,0.04);
+}
+.c-user { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.2rem; }
+.c-avatar {
+  width: 34px; height: 34px;
+  background: var(--red);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .65rem; color: #fff; font-weight: 700;
+}
+.c-handle { font-size: .88rem; font-weight: 700; color: var(--ink); }
+.c-text { font-size: .95rem; color: var(--ink); line-height: 1.85; margin-bottom: .8rem; }
+.c-text .tag { color: var(--red); font-weight: 600; }
+.c-hashtags { font-size: .75rem; color: var(--red); font-weight: 600; line-height: 1.8; opacity: .6; }
+
+.cta {
+  background: var(--deep);
+  text-align: center;
+  padding: 4.5rem 1.5rem;
+  position: relative;
+  color: #fff;
+}
+.cta::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--yellow), transparent);
+}
+.cta-icon { font-size: 2.5rem; margin-bottom: .8rem; display: block; }
+.cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.4rem, 5vw, 2rem);
+  color: var(--yellow);
+  font-style: italic;
+  margin-bottom: .5rem;
+}
+.cta p {
+  font-size: .92rem;
+  color: rgba(255,255,255,0.4);
+  max-width: 420px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.7;
+}
+.cta-btn {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--deep);
+  font-weight: 700;
+  font-size: .82rem;
+  padding: .85rem 2.4rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+.cta-btn:hover { background: var(--yellow-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(232,200,32,0.3); }
+.cta-deadline { margin-top: 1rem; font-size: .6rem; color: rgba(255,255,255,0.2); letter-spacing: 1.5px; text-transform: uppercase; }
+
+.footer {
+  background: #0E0A06;
+  text-align: center;
+  padding: 1.2rem;
+}
+.footer a { font-size: .72rem; font-weight: 700; color: var(--yellow); text-decoration: none; letter-spacing: 1.5px; }
+.footer .sub { font-size: .45rem; color: rgba(255,255,255,0.06); margin-top: .3rem; }
+
+.reveal { opacity:0; transform:translateY(20px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+@media (max-width: 500px) {
+  .answer-card { padding: 2rem 1.4rem 1.6rem; }
+  .taunt-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="ig-bar">🧹 <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-brand">G A L A &nbsp; H O M E &nbsp; C L E A N I N G</div>
+  <div class="hero-badge">Contest Alert 🔥</div>
+  <h1>Amma's Most<br><span class="warm">Savage</span> <span class="italic">Cleaning</span><br>Taunts</h1>
+  <div class="hero-prize">🎁 Win a Gala Hamper</div>
+  <p class="hero-sub">They asked for the funniest or most savage cleaning line your mom has ever said. One? I have an entire anthology. Here's the highlight reel.</p>
+
+  <div class="answer-card">
+    <div class="answer-ribbon">The #1 Taunt</div>
+    <div class="answer-q">"What's your mom's most savage cleaning taunt?"</div>
+    <div class="answer-body">
+      Amma walks into my room, looks at the floor, looks at me, and says:<br><br>
+      <span class="fire">"I'm not asking you to clean the house. I'm asking you to not make it look like a crime scene."</span> 🧹💀<br><br>
+      She said this with <span class="hl">zero emotion</span>. No anger. No frustration. Just cold, surgical disappointment. The kind that makes you immediately start picking up your clothes without being told twice.<br><br>
+      She then added: <span class="fire">"The broom is in the corner. It's been there for 3 days. It's lonely. Go say hello."</span><br><br>
+      I cleaned my room that day, the next day, and every day for a week. <span class="hl">That's the power of a well-timed Amma taunt.</span> No shouting needed. Just words sharper than any broom.
+    </div>
+    <div class="answer-sign">— Cleaned immediately after hearing this 🧹</div>
+    <div class="answer-footer">🔥 Savage level: nuclear | Room status: cleaned in 4 minutes flat</div>
+  </div>
+</section>
+
+<!-- ═══ TAUNT COLLECTION ═══ -->
+<section class="section taunt-section">
+  <div class="section-tag">The Full Collection</div>
+  <h2>Amma's Greatest Cleaning Hits</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">One taunt wasn't enough. Here's the complete archive of Amma's cleaning savagery:</p>
+
+  <div class="taunt-grid">
+    <div class="t-card reveal">
+      <span class="t-emoji">🧹</span>
+      <div class="t-title">The Broom Introduction</div>
+      <div class="t-quote">"The broom is in the corner. It's been there for 3 days. It's lonely. Go say hello."</div>
+      <div class="t-text">Said with a straight face while watching her serial. Didn't even look up from the TV. Maximum damage, minimum effort.</div>
+      <div class="t-tag">🌶️🌶️🌶️🌶️ — passive-aggressive masterpiece</div>
+    </div>
+    <div class="t-card reveal">
+      <span class="t-emoji">🛏️</span>
+      <div class="t-title">The Bed Audit</div>
+      <div class="t-quote">"You slept or you wrestled? Because this bed looks like it lost a fight."</div>
+      <div class="t-text">She said this at 7 AM while handing me filter coffee. The coffee was warm. The roast was ice cold. I made my bed with military precision for the next month.</div>
+      <div class="t-tag">🌶️🌶️🌶️ — morning ambush</div>
+    </div>
+    <div class="t-card reveal">
+      <span class="t-emoji">👟</span>
+      <div class="t-title">The Footwear Trial</div>
+      <div class="t-quote">"There are 4 people in this house and 17 chappals at the door. Explain."</div>
+      <div class="t-text">She counted them. She actually counted the chappals. Then she stood there waiting for an explanation like a judge waiting for a plea. Nobody had one.</div>
+      <div class="t-tag">🌶️🌶️🌶️🌶️🌶️ — courtroom energy</div>
+    </div>
+    <div class="t-card reveal">
+      <span class="t-emoji">🍽️</span>
+      <div class="t-title">The Sink Situation</div>
+      <div class="t-quote">"The sink is not a parking lot. Your plates don't need overnight stay."</div>
+      <div class="t-text">This was delivered at 10 PM when she found two plates and a glass from lunch still sitting in the sink. The dishes were washed within 90 seconds. World record.</div>
+      <div class="t-tag">🌶️🌶️🌶️ — kitchen justice</div>
+    </div>
+    <div class="t-card reveal">
+      <span class="t-emoji">🧺</span>
+      <div class="t-title">The Laundry Logic</div>
+      <div class="t-quote">"The washing machine is 6 feet away. Your clothes are on the chair. What's the obstacle?"</div>
+      <div class="t-text">She looked at the chair, then at the washing machine, then at me — like she was solving a geometry problem and I was the variable that didn't make sense.</div>
+      <div class="t-tag">🌶️🌶️🌶️🌶️ — mathematical roast</div>
+    </div>
+    <div class="t-card reveal">
+      <span class="t-emoji">💧</span>
+      <div class="t-title">The Mopping Warning</div>
+      <div class="t-quote">"I just mopped. If you walk on this floor with dirty feet, I'm mopping YOU next."</div>
+      <div class="t-text">This isn't a taunt. This is a threat. And everyone in the house knows she means it. We all waited at the doorstep like obedient puppies until the floor dried.</div>
+      <div class="t-tag">🌶️🌶️🌶️🌶️🌶️ — threat level: maximum</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ THE GOAT ═══ -->
+<section class="section goat-section">
+  <div class="section-tag">The GOAT Taunt</div>
+  <h2>The One That Ended All Arguments</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">Every collection has a crown jewel. This is Amma's all-time best:</p>
+
+  <div class="goat-card reveal">
+    <span class="goat-emoji">👑🧹</span>
+    <div class="goat-text">
+      One Sunday morning, the house was messy. Everyone was on their phones. Amma picked up the broom, put it in the centre of the hall, sat down on the sofa, and said:<br><br>
+      <span class="warm">"The broom is free. First person to pick it up gets dinner of their choice. Last person gets my chappal."</span><br><br>
+      Three people jumped up simultaneously. The house was spotless in 20 minutes. She didn't lift a finger. She just sat there sipping her filter coffee, watching us clean, with the <span class="warm">most satisfied expression a human being has ever worn</span>.<br><br>
+      That's not a taunt. That's strategy. That's leadership. That's Amma.
+    </div>
+    <div class="goat-small">The broom gambit — a masterclass in household management 🧹☕</div>
+  </div>
+</section>
+
+<!-- ═══ COMMENT ═══ -->
+<section class="section comment-section">
+  <div class="section-tag">The Comment Drop</div>
+  <h2>My Entry</h2>
+  <p class="section-desc" style="margin:0 auto 2.2rem;">Here's what I'm posting:</p>
+
+  <div class="comment-box reveal">
+    <div class="c-user">
+      <div class="c-avatar">P</div>
+      <div class="c-handle">@ink__and__papers</div>
+    </div>
+    <div class="c-text">
+      Amma's most savage cleaning taunt? She walked into my room, looked at the floor, and said with ZERO emotion: "I'm not asking you to clean the house. I'm asking you to not make it look like a crime scene." 🧹💀<br><br>
+      Then she added: "The broom is in the corner. It's been there for 3 days. It's lonely. Go say hello." I cleaned my room in 4 minutes flat. 😂<br><br>
+      But the GOAT? One Sunday, house was messy, everyone on phones. She put the broom in the centre of the hall and said: "First person to pick it up gets dinner of their choice. Last person gets my chappal." Three people jumped up. House was spotless in 20 minutes. She just sat there sipping filter coffee watching us clean. 🧹☕👑<br><br>
+      That's not a taunt — that's STRATEGY. <span class="tag">@gala_homecleaning</span> 🔥<br><br>
+      Following ✅
+    </div>
+    <div class="c-hashtags">
+      #Gala #GalaHomeCleaning #Cleaning #ContestAlert #Contest #MothersDay #MaaKeNazarSeDekho #SavageAmma #CleaningTaunts #BroomGambit
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═══ -->
+<section class="cta">
+  <span class="cta-icon">🧹</span>
+  <h2>She turned cleaning into a competitive sport. Pick her, Gala.</h2>
+  <p>I documented Amma's entire cleaning taunt anthology — with spice ratings — and built a website about it. She'd say "Instead of making websites, go mop the floor."</p>
+  <a href="https://instagram.com/gala_homecleaning" target="_blank" class="cta-btn">Visit @gala_homecleaning →</a>
+  <div class="cta-deadline">Contest valid till 10th May — Winner via DM 🎁</div>
+</section>
+
+<div class="ig-bar">🧹 Swept clean by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a></div>
+
+<div class="footer">
+  <a href="https://instagram.com/ink__and__papers" target="_blank">📸 @ink__and__papers</a>
+  <div class="sub">the broom is in the corner — it's lonely — go say hello</div>
+</div>
+
+<script>
+const revEls = document.querySelectorAll('.reveal');
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revEls.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
